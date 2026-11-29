@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تک‌شاپ | لوازم جانبی کامپیوتر</title>
+  <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+
+<div class="cart-overlay" id="cartOverlay"></div>
+    <!-- باکس سبد خرید -->
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-header">
+            <h2>سبد خرید</h2>
+            <button class="close-btn" id="closeCart">×</button>
+        </div>
+
+        <div class="cart-items" id="cartItems">
+            <p class="empty-cart">هنوز محصولی اضافه نکردی</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+            <span>جمع کل:</span>
+            <span class="cartTotal"><span>0</span> تومان</span>
+            </div>
+            <button class="checkout-btn">ادامه خرید</button>
+        </div>
+    </div>
+  <!-- هدر -->
+  <header>
+    <div class="container header-content">
+      <div class="logo">🖥️ تک‌شاپ</div>
+      <button class="cart-btn" id="cartBtn">
+        سبد خرید
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- هیرو -->
+  <section class="hero">
+    <h1>لوازم جانبی کامپیوتر</h1>
+    <p>بهترین محصولات با قیمت مناسب برای تمرین جاوااسکریپت</p>
+  </section>
+
+  <!-- محصولات -->
+  <section class="products">
+    <div class="container">
+      <div class="products-grid" id="productsGrid">
+
+        <!-- محصول ۱ -->
+        <div class="product-card" data-id="1">
+          <div class="product-image">🖱️</div>
+          <div class="product-info">
+            <h3 class="product-name">ماوس گیمینگ RGB</h3>
+            <p class="product-desc">ماوس حرفه‌ای با نورپردازی و دقت بالا</p>
+            <div class="product-footer">
+              <span class="product-price">۸۵۰,۰۰۰ تومان</span>
+              <button class="add-btn">افزودن</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- محصول ۲ -->
+        <div class="product-card" data-id="2">
+          <div class="product-image">⌨️</div>
+          <div class="product-info">
+            <h3 class="product-name">کیبورد مکانیکی</h3>
+            <p class="product-desc">سوییچ آبی، مناسب تایپ و گیم</p>
+            <div class="product-footer">
+              <span class="product-price">۱,۴۵۰,۰۰۰ تومان</span>
+              <button class="add-btn">افزودن</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- محصول ۳ -->
+        <div class="product-card" data-id="3">
+          <div class="product-image">🎧</div>
+          <div class="product-info">
+            <h3 class="product-name">هدفون بلوتوث</h3>
+            <p class="product-desc">بی‌سیم با نویز کنسلینگ و باس قوی</p>
+            <div class="product-footer">
+              <span class="product-price">۲,۱۰۰,۰۰۰ تومان</span>
+              <button class="add-btn">افزودن</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- محصول ۴ -->
+        <div class="product-card" data-id="4">
+          <div class="product-image">💾</div>
+          <div class="product-info">
+            <h3 class="product-name">هارد اکسترنال ۱ ترابایت</h3>
+            <p class="product-desc">پرسرعت و مقاوم در برابر ضربه</p>
+            <div class="product-footer">
+              <span class="product-price">۱,۷۸۰,۰۰۰ تومان</span>
+              <button class="add-btn">افزودن</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- محصول ۵ -->
+        <div class="product-card" data-id="5">
+          <div class="product-image">📷</div>
+          <div class="product-info">
+            <h3 class="product-name">وبکم Full HD</h3>
+            <p class="product-desc">کیفیت ۱۰۸۰p مناسب کلاس و جلسه آنلاین</p>
+            <div class="product-footer">
+              <span class="product-price">۹۲۰,۰۰۰ تومان</span>
+              <button class="add-btn">افزودن</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- محصول ۶ -->
+        <div class="product-card" data-id="6">
+          <div class="product-image">💻</div>
+          <div class="product-info">
+            <h3 class="product-name">استند لپ‌تاپ آلومینیومی</h3>
+            <p class="product-desc">خنک‌کننده و قابل تنظیم ارتفاع</p>
+            <div class="product-footer">
+              <span class="product-price">۶۸۰,۰۰۰ تومان</span>
+              <button class="add-btn">افزودن</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- فوتر -->
+  <footer>
+    <div class="container">
+      ساخته شده برای تمرین جاوااسکریپت 💙
+    </div>
+  </footer>
+<script src="./index.js"></script>
+</body>
+</html>
